@@ -1,3 +1,23 @@
-# Power BI Dashboard
 
-This folder contains the interactive Power BI dashboard developed to visualize retail sales performance, customer behavior, product performance, and order insights.
+## 📊 Power BI Dashboard
+
+The interactive Retail Sales Analysis Dashboard is developed using Microsoft Power BI.
+
+**Dashboard Highlights:**
+- Sales Performance Analysis
+- Customer Analysis
+- Product Analysis
+- Order Analysis
+- KPI Tracking and Interactive Filters
+
+**Key Business KPIs:**
+- Total Revenue: 6.26M
+- Total Orders: 9,742
+- Total Customers: 1,497
+
+### Live Dashboard
+
+https://app.powerbi.com/view?r=eyJrIjoiZmE1MDcyNDItMWM4MC00MmJiLWJjYzUtMmRlZTI2OWRlODFlIiwidCI6IjQyNGYxZjFlLWFlNjgtNDVkZi1iZGM5LTdiYmM3MTQ5ZDk3MiJ9
+
+### Tools & Technologies
+Power BI | Python | SQL | Excel | Pandas
